@@ -1,0 +1,24 @@
+[
+  {
+    "id": "doc_001",
+    "title": "Q2 Supplier Concentration Risk Memo",
+    "category": "Supply Chain",
+    "source": "Board Intelligence",
+    "text": "Three component suppliers represent 61% of constrained inventory exposure across APAC lanes."
+  },
+  {
+    "id": "doc_002",
+    "title": "Cloud Security Incident Retrospective",
+    "category": "Cybersecurity",
+    "source": "Security Operations",
+    "text": "The anomaly originated from an over-permissive workload identity and was contained in 17 minutes."
+  },
+  {
+    "id": "doc_003",
+    "title": "European AI Act Readiness Assessment",
+    "category": "Regulatory Risk",
+    "source": "Legal Research",
+    "text": "High-risk model inventory coverage improved to 95%, with remaining gaps concentrated in vendor systems."
+  }
+]
+

@@ -1,0 +1,37 @@
+<svg width="360" height="360" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shield" x1="76" y1="48" x2="290" y2="312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.5" stop-color="#94A3B8"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="brain" x1="91" y1="99" x2="265" y2="262" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.45" stop-color="#0F4C81"/>
+      <stop offset="1" stop-color="#061A3A"/>
+    </linearGradient>
+    <linearGradient id="circuit" x1="105" y1="103" x2="260" y2="241" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A7F3D0"/>
+      <stop offset="0.5" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <filter id="softShadow" x="38" y="28" width="286" height="302" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#020617" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="360" height="360" rx="72" fill="#F8FAFC"/>
+  <g filter="url(#softShadow)">
+    <path d="M181.2 43.5L292.8 108V237L181.2 301.5L69.6 237V108L181.2 43.5Z" fill="url(#shield)" stroke="#E2E8F0" stroke-width="9"/>
+    <path d="M91 241.5V119.5L181 67.5L271 119.5V241.5" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <path d="M128.4 213.5C104.8 210.3 88 193.4 88 171.6C88 151.3 101.1 136 119.4 131.4C122.6 110 141 95 163.4 95C175.2 95 186.2 99.2 194.9 106.2C204.3 98.7 216.9 96.1 229.3 100.7C245.5 106.7 254.6 120.4 254.9 136.5C269.1 142.5 278.2 156 278.2 172.3C278.2 193.9 263.2 210.3 242 214.7C234.2 233.8 215.2 245.8 194.2 241.8C183 250.9 166.2 253.5 150.8 245.5C140.7 240.2 133.5 228.7 128.4 213.5Z" fill="url(#brain)" stroke="#082F49" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M178 263V152M178 152L137 245M178 152L221 248" stroke="#E5E7EB" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M125 165H154C163 165 170 158 170 149V127M208 132V163C208 172 215 179 224 179H252M139 198H159C168 198 176 206 176 215V236M222 209H205C196 209 189 216 189 225V243M114 181L139 181M230 142L252 142M153 124H132" stroke="url(#circuit)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="178" cy="152" r="18" fill="#67E8F9" stroke="#0E7490" stroke-width="6"/>
+  <circle cx="125" cy="165" r="12" fill="#5EEAD4" stroke="#0E7490" stroke-width="5"/>
+  <circle cx="208" cy="132" r="11" fill="#A7F3D0" stroke="#0E7490" stroke-width="5"/>
+  <circle cx="252" cy="179" r="11" fill="#67E8F9" stroke="#0E7490" stroke-width="5"/>
+  <circle cx="139" cy="198" r="10" fill="#22D3EE" stroke="#0E7490" stroke-width="5"/>
+  <circle cx="222" cy="209" r="10" fill="#5EEAD4" stroke="#0E7490" stroke-width="5"/>
+  <circle cx="132" cy="124" r="9" fill="#A7F3D0" stroke="#0E7490" stroke-width="5"/>
+</svg>
